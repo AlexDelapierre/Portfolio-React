@@ -15,3 +15,17 @@ h3 {
 .career p{
   margin-bottom: 3rem;
 }
+
+.career__subtitle {
+  font-size: 2rem;
+}
+
+.career__list {
+  margin-bottom: 1.5rem;
+  padding-left: 2.5rem;
+}
+
+.career__list li {
+  font-size: 2rem;
+  list-style: disc;
+}

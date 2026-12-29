@@ -10,12 +10,23 @@
 
 @media (min-width: 768px) { 
 	.projectCards-grid {
-		grid-template-columns: repeat(auto-fit, minmax(40vw, 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(40vw, 1fr));
 	}
 }
 
 @media (min-width: 1024px) and (orientation:landscape) {
 	.projectCards-grid {
-		grid-template-columns: repeat(auto-fit, minmax(20vw, 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(20vw, 1fr));
 	}
+}
+
+.projects-title {
+  text-align: center;
+  font-size: 3rem;
+  margin: 6rem 0 4rem;
+}
+
+.projects-group-title {
+  font-size: 2.4rem;
+  margin: 4rem 0 2rem;
 }

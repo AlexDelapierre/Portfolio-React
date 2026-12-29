@@ -8,14 +8,13 @@ function About() {
         <div className="about__content">
           <h2>A propos <span className='primary-color'>de moi</span></h2>
           <p>
-            Développeur web full stack junior React/Node.js et PHP/Symfony, <span className="primary-color">certifié RNCP niveau 5 (Bac+2) - Développeur web et web mobile</span>, je pratique la programmation depuis plus de 3 ans avec une implication constante. 
+            Développeur full stack, j’ai travaillé un an en alternance chez <span className="primary-color">Hunimalis</span> sur des applications PHP/Symfony utilisées par des professionnels du monde animalier. Pendant cette alternance, je me suis également formé à React, Next.js et Node.js avec OpenClassrooms. J’intègre l’IA à mon travail quotidien (Claude Code, Claude Design), en relisant et en testant le code proposé.
           </p>
           <p>
-            À travers mes projets personnels, j’ai appris à relever des défis techniques, améliorer ma capacité à résoudre des problèmes, et concevoir des solutions efficaces et adaptées aux utilisateurs.
-            Mon approche combine <span className="primary-color">autonomie, rigueur technique et capacité d'adaptation</span> - des qualités forgées par 3 années d'apprentissage continu.
+            Je pratique la programmation depuis <span className="primary-color">cinq ans</span> et je suis <span className="primary-color">certifié RNCP niveau 5 (Bac+2) - Développeur web et web mobile</span>. Je combine <span className="primary-color">autonomie, rigueur technique et capacité d'adaptation</span>.
           </p>
           <p>
-            Disponible pour une nouvelle opportunité (emploi, alternance ou stage), je recherche des projets stimulants où mettre à profit mes compétences et ma soif d'apprendre de nouvelles technologies.
+            Disponible pour un poste de développeur full stack, je recherche des projets stimulants où mettre à profit mes compétences et ma soif d'apprendre de nouvelles technologies.
           </p>
         </div>
         <div className="about__btns">
