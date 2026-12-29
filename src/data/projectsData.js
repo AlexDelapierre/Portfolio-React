@@ -13,6 +13,7 @@ import KasaDesktop from "../assets/img/Kasa_desktop.jpg";
 import AbricotMobile from "../assets/img/Abricot_mobile.png";
 import AbricotDesktop from "../assets/img/Abricot_desktop.jpg";
 import SportSeeDesktop from "../assets/img/SportSee_desktop.jpg";
+import SportSeeMobile from "../assets/img/SportSee_mobile.png";
 import TomTrocDesktop from "../assets/img/TomTroc_desktop.jpg";
 import TomTrocMobile from "../assets/img/TomTroc_mobile.png";
 import SpaDesktop from "../assets/img/SPA_desktop.jpg";
@@ -69,11 +70,11 @@ const projectsData = [
   },
   {
     stack: "js",
-    imageMobile: SportSeeDesktop,
+    imageMobile: SportSeeMobile,
     imageDesktop: SportSeeDesktop,
     title: "SportSee",
     tags: ["React", "React Router", "TypeScript", "Tailwind CSS", "Recharts"],
-    description: "Tableau de bord sportif : profil du coureur, distances et fréquence cardiaque en graphiques. Front-end React connecté à une API fournie par OpenClassrooms. Application conçue pour ordinateur.",
+    description: "Tableau de bord sportif : profil du coureur, distances et fréquence cardiaque en graphiques. Front-end React connecté à une API fournie par OpenClassrooms.",
     liveLink: "https://sportsee.alexandredelapierre.fr/",
     codeLink: "https://github.com/AlexDelapierre/Sportsee",
   },
