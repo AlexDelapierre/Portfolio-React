@@ -49,7 +49,7 @@ function Socials({ align = "center" }) {
 
       <div className="social">
         <a
-          href="https://cv.alexdelapierre.fr/"
+          href="https://cv.alexandredelapierre.fr/"
           className="social-icon-link"
           target="_blank"
           rel="noreferrer"

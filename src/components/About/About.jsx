@@ -19,7 +19,7 @@ function About() {
         </div>
         <div className="about__btns">
           <a 
-            href="https://cv.alexdelapierre.fr/"
+            href="https://cv.alexandredelapierre.fr/"
             target="_blank" 
             rel="noopener noreferrer"  
             className="btn btn-cv btn-primary btn-primary:hover">Mon CV Web</a>

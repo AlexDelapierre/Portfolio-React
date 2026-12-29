@@ -5,7 +5,7 @@ const skillsData = [
     {
       icon: FaDatabase,
       title: "Backend",
-      tags: ["PHP", "Symfony", "Doctrine", "Node.js", "Express", "TypeScript", "MySQL / MariaDB", "MongoDB", "Mongoose", "API REST"],
+      tags: ["PHP", "Symfony", "Doctrine", "Prisma", "Node.js", "Express", "TypeScript", "MySQL / MariaDB", "MongoDB", "Mongoose", "API REST"],
       backgroundColor: "#184e56",
       color: "#05df72"
     },
